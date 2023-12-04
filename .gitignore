@@ -57,7 +57,6 @@ Thumbs.db
 build/
 .dart_tool/
 .idea/
-.vscode/
 android/.gradle/
 android/app/build/
 ios/.generated/
@@ -77,3 +76,4 @@ ios/Flutter/Flutter.xcworkspace/
 *.xcworkspace/
 *.xcuserdatad
 android/local.properties
+config.bat
